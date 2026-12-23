@@ -26,3 +26,4 @@ Me interesan el análisis y las ecuaciones diferenciales, además de la
 inteligencia artificial y los modelos.
 
 Actualmente estoy interesado en enseñar para primeros cursos de Educación Superior. 
+
