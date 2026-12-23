@@ -25,5 +25,4 @@ Universidad de Chile.
 Me interesan el análisis y las ecuaciones diferenciales, además de la
 inteligencia artificial y los modelos.
 
-Actualmente trabajo en mi unidad de investigación sobre **[tema]**,
-guiada por **[profesor/a]**.
+Actualmente estoy interesado en enseñar para primeros cursos de Educación Superior. 
