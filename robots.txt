@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://mauroalquinta.github.io/al-folio/sitemap.xml
