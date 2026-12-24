@@ -1,0 +1,24 @@
+<div class="pdf-box" data-pdf="{{ include.file | relative_url }}"></div>
+<script type="module">
+const box = document.querySelector(".pdf-box");
+const url = box.dataset.pdf;
+if (navigator.pdfViewerEnabled && window.innerWidth >= 800) {
+  box.innerHTML = `<iframe src="${url}" width="100%" height="850" style="border:none"></iframe>`;
+} else {
+  const base = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/legacy/build/";
+  const pdfjs = await import(base + "pdf.min.mjs");
+  pdfjs.GlobalWorkerOptions.workerSrc = base + "pdf.worker.min.mjs";
+  const pdf = await pdfjs.getDocument(url).promise;
+  for (let n = 1; n <= pdf.numPages; n++) {
+    const page = await pdf.getPage(n);
+    const width = box.clientWidth / page.getViewport({ scale: 1 }).width;
+    const viewport = page.getViewport({ scale: width * Math.min(window.devicePixelRatio, 2) });
+    const canvas = document.createElement("canvas");
+    canvas.width = viewport.width;
+    canvas.height = viewport.height;
+    canvas.style.cssText = "width:100%;margin-bottom:12px";
+    box.appendChild(canvas);
+    await page.render({ canvasContext: canvas.getContext("2d"), viewport }).promise;
+  }
+}
+</script>
