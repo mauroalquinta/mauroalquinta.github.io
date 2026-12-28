@@ -1,6 +1,6 @@
 ---
 layout: page
-title: UI
+title: Unidad de investigación
 description: Unidad de investigación
 permalink: /investigacion/
 nav: true
