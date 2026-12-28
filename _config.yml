@@ -7,7 +7,7 @@ first_name: Mauro
 middle_name: Antonio
 last_name: Alquinta Pizarro
 contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
+  Para consultas académicas, oportunidades de docencia o colaboración, puedes contactarme preferentemente por correo electrónico.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
